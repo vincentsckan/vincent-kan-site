@@ -157,4 +157,16 @@
       <news:keywords>UFO,UAP,digest,roundup</news:keywords>
     </news:news>
   </url>
+  <url>
+    <loc>https://www.disclosurehk.com/blog/ufo-rapid-20261218030034/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DisclosureHK</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T03:00:34.000Z</news:publication_date>
+      <news:title><![CDATA[🛸 UFO Rapid Digest x2]]></news:title>
+      <news:keywords>UFO,UAP,digest,roundup</news:keywords>
+    </news:news>
+  </url>
 </urlset>
